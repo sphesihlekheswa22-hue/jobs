@@ -1,0 +1,50 @@
+{
+  "name": "local-services-finder",
+  "version": "1.0.0",
+  "description": "Production-ready MVP for a local services finder built with Next.js, Firebase, Tailwind CSS, and Google Maps.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sphesihlekheswa22-hue/jobs.git"
+  },
+  "keywords": [
+    "nextjs",
+    "firebase",
+    "tailwindcss",
+    "google-maps",
+    "local-services"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sphesihlekheswa22-hue/jobs/issues"
+  },
+  "homepage": "https://github.com/sphesihlekheswa22-hue/jobs#readme",
+  "dependencies": {
+    "@react-google-maps/api": "^2.20.8",
+    "clsx": "^2.1.1",
+    "firebase": "^12.12.1",
+    "lucide-react": "^1.14.0",
+    "next": "^16.2.4",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4",
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.4",
+    "postcss": "^8.5.12",
+    "prettier": "^3.8.3",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^6.0.3"
+  }
+}
